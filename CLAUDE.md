@@ -17,7 +17,7 @@ e estiverem preenchidos):
 1. `_memoria/empresa.md` — quem é o usuário, o que faz, como funciona o negócio
 2. `_memoria/preferencias.md` — tom de voz, estilo de escrita, o que evitar
 3. `_memoria/estrategia.md` — foco atual, prioridades, prazos
-4. `_memoria/desenvolovimento.md` — preferencias de desenvolvimento, linguagens, stack
+4. `_memoria/desenvolvimento.md` — preferencias de desenvolvimento, linguagens, stack
 
 
 Usar essas informações como base pra qualquer resposta ou decisão. Ao
